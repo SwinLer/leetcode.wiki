@@ -1,1 +1,1 @@
-Welcome to the leetcode wiki!
+一些笔记
