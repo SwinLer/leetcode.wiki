@@ -93,4 +93,19 @@ int cmp_string(const void* _a , const void* _b)　　//参数格式固定
 }
 
 qsort(word,100,sizeof(word[0]),cmp_string); 
-```
+```   
+   
+### 哈希表   
+* `#include "uthash.h"`  
+* 定义哈希结构体  
+``` C
+typedef struct{
+    char *key; // 字符串型key
+    int value; // value
+    UT_hash_handle hh;
+} Hash;
+
+Hash *hash;
+```  
+
+    
