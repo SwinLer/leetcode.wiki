@@ -1,4 +1,4 @@
-### <span id="d-array">动态数组</span>
+### 动态数组
 * 一维数组
 ``` C
 int *monoStack = (int *)malloc(sizeof(int) * TSize);//从内存堆分配内存，未初始化
@@ -111,7 +111,7 @@ Hash *hash;
 ### 指针  
 * `int*`:   
     - 指向int的指针   
-    - 一维数组，见[动态数组](#d-array)  
+    - 一维数组，见[动态数组](#动态数组)  
 * `int**`:  
     - 指向 指向int指针 的指针  
     - 二维数组   
