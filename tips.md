@@ -1,4 +1,4 @@
-### 动态数组
+### 动态数组<div id="d-array"></div>
 * 一维数组
 ``` C
 int *monoStack = (int *)malloc(sizeof(int) * TSize);//从内存堆分配内存，未初始化
@@ -107,5 +107,20 @@ typedef struct{
 
 Hash *hash;
 ```  
+   
+### 指针  
+* `int*`:   
+    - 指向int的指针   
+    - 一维数组，见[动态数组](#d-array)  
+* `int**`:  
+    - 指向 指向int指针 的指针  
+    - 二维数组   
+* `struct node*`:   
+    - 指向结构体的指针   
+    - 存储结构体元素的数组   
+* `struct node**`:  
+    - 指向 指向结构体指针 的指针  
+    - 一维数组，内部元素为指向结构体的指针，即存储指针的数组  
+    - 二维数组，内部元素为结构体元素  
 
     
