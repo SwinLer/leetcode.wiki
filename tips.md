@@ -1,4 +1,4 @@
-### 动态数组<div id="d-array"></div>
+### <span id="d-array">动态数组</span>
 * 一维数组
 ``` C
 int *monoStack = (int *)malloc(sizeof(int) * TSize);//从内存堆分配内存，未初始化
