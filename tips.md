@@ -127,4 +127,29 @@ Hash *hash;
      
 ### 解决树的问题   
 * bfs：队列  
-* dfs：递归
+* dfs：递归   
+   
+### error: initializer element is not constant [solution.c]  
+- 全局变量c的值不能在编译时确定，要在执行是确定  
+- C语言标准：全局变量(external variable)和静态变量 (static variable)的初始化式必须为常量表达式   
+``` C  
+// 错误代码  
+
+#include <stdio.h>  
+int a = 1;  
+int b = 2;  
+int c = a+b; // c符值错误  
+char * p1 = (char *) malloc(10); // 全局变量符值错误
+
+//  正确代码
+#include <stdio.h>  
+int a = 1;  
+int b = 2;  
+int c;// 只声明c
+char * p1; // 只声明，此处在编译时确定全局变量的值
+
+int main(){
+    c = a + b;
+    p1 = (char *) malloc(10);// 在程序运行时分配内存
+}
+```  
